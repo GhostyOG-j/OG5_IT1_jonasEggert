@@ -86,7 +86,7 @@ public class FibonacciGUI extends Frame {
       if(iteration.getState())
         paarzahl = fibo.fiboIterativ(i);
       else
-        paarzahl = fibo.fiboRekursiv(i);
+        paarzahl = fibo.e(i);
       ausgabe.append("    "+i+"\t"+paarzahl+"\n");
     }//for
   } //startActionPerformed

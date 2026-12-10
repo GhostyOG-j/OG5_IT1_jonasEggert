@@ -7,31 +7,39 @@ package fibonacci;
    Autor:
    Version: 1.0
    Datum:
-*/
+ */
 public class Fibonacci{
-   // Konstruktor
-   Fibonacci(){
-   }
-   
-  /**
-    * Rekursive Berechnung der Fibonacci-Zahl an n-te Stelle
-    * @param n 
-    * @return die n-te Fibonacci-Zahl
-   */
-  long fiboRekursiv(int n){
-      //vorl�ufig:
-      return 0;
-  }//fiboRekursiv
+	// Konstruktor
+	Fibonacci(){
+	}
 
-  /**
-   * Iterative Berechnung der Fibonacci-Zahl an n-te Stelle
-   * @param n 
-   * @return die n-te Fibonacci-Zahl
-  */
-  long fiboIterativ(int n){
-    //vorl�ufig:
-      return 0;
-  }//fiboIterativ
+	/**
+	 * Rekursive Berechnung der Fibonacci-Zahl an n-te Stelle
+	 * @param n 
+	 * @return die n-te Fibonacci-Zahl
+	 */
+	long e (int n){			// Code zur Tabelle der Kanickel
+
+		if(n < 0){
+			return 0;
+		}
+
+		if(n < 2){
+			return n;
+		}
+
+		return e (n - 1) + e (n - 2);
+	}
+
+	/**
+	 * Iterative Berechnung der Fibonacci-Zahl an n-te Stelle
+	 * @param n 
+	 * @return die n-te Fibonacci-Zahl
+	 */
+	long fiboIterativ(int n){
+		//vorl�ufig:
+		return 0;
+	}//fiboIterativ
 
 }// Fibonnaci
 
